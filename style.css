@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  /* Prevent touch scrolling and selection on mobile */
+  touch-action: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  /* Prevent pull-to-refresh on mobile */
+  overscroll-behavior: none;
+  /* Prevent text size adjustment */
+  -webkit-text-size-adjust: 100%;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+  background: #111;
+  /* Prevent touch actions on canvas */
+  touch-action: none;
+  /* Optimize rendering */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
